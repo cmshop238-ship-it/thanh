@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix ChangeMindset AI Clip Studio",
+  "description": "Biến video dài thành video ngắn 9:16 với phân tích AI, phụ đề tiếng Việt tự động, trình chỉnh sửa và xuất MP4 bằng FFmpeg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
